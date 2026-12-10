@@ -5,12 +5,21 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-64748b?style=flat)](LICENSE)
 <!-- opendevs-badges:end -->
 
+> [!IMPORTANT]
+> **Archived (December 2026).** This repository is read-only and no longer maintained. The
+> conditional-maintenance gate measured from 2026-07-14 was not met: no named owner was
+> assigned by the 30-day checkpoint, and the 60-day checkpoint (one exam vertical, published
+> evaluation results, a small comparison test) passed on 2026-09-12 without those results.
+> As the [Maintenance gate](#maintenance-gate) section said it would be in that case, the
+> project is archived. The code stays available under Apache-2.0 and can be forked; see
+> [Revival conditions](#revival-conditions).
+
 Korean-first study tooling — currently being narrowed from a broad "AI study OS"
 concept toward a focused target: a **source-grounded error-remediation engine**
 for a single Korean exam track. That target is a direction, not a description of
 what runs today (see [Implementation status](#implementation-status)).
 
-> **Status: Experimental / Pre-alpha.**
+> **Status: Archived (2026-12). Was Experimental / Pre-alpha.**
 >
 > This repository contains a working **text-only vertical slice** — Korean
 > ingestion with resolvable citations, fail-closed summary generation, an
@@ -270,6 +279,17 @@ This repo is kept as a **Labs / Experimental** project under a conditional gate:
 
 Pass the gate → the project continues as `v0.1.0-alpha`. Miss it → the repository
 is archived with a banner and documented revival conditions.
+
+**Outcome (December 2026): the gate was missed and the repository is archived.**
+
+### Revival conditions
+
+Work would resume here, or in a fork, only with all of the following:
+
+- a named owner who commits to the project;
+- one concrete exam track chosen, with source material that may be used and published;
+- golden fixtures and evaluation results that can be published;
+- a plan for the small comparison test against existing tools before any new feature work.
 
 ---
 
